@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'screens/task_home_screen.dart';
 
 void main() {
@@ -10,17 +10,24 @@ class TaskManagerApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    const seedColor = Color(0xFF5B5CE2);
+
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Task Manager',
       theme: ThemeData(
-        primarySwatch: Colors.indigo,
         useMaterial3: true,
-        scaffoldBackgroundColor: const Color(0xFFF5F6FA),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: seedColor,
+          primary: seedColor,
+          surface: const Color(0xFFFFFFFF),
+        ),
+        scaffoldBackgroundColor: const Color(0xFFF6F7FB),
+        visualDensity: VisualDensity.adaptivePlatformDensity,
         appBarTheme: const AppBarTheme(
-          backgroundColor: Colors.indigo,
-          foregroundColor: Colors.white,
-          centerTitle: true,
+          backgroundColor: Colors.white,
+          foregroundColor: Color(0xFF25273A),
+          surfaceTintColor: Colors.transparent,
         ),
       ),
       home: const TaskHomeScreen(),

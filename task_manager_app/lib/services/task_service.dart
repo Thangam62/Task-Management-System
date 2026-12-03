@@ -1,8 +1,12 @@
 import 'dart:convert';
+
 import 'package:http/http.dart' as http;
+
 import '../models/task.dart';
 
 class TaskService {
+  const TaskService();
+
   static const String baseUrl = 'http://localhost:5287/api/Tasks';
 
   // GET - Get all tasks
@@ -50,9 +54,7 @@ class TaskService {
 
   // DELETE - Delete task
   Future<void> deleteTask(int id) async {
-    final response = await http.delete(
-      Uri.parse('$baseUrl/$id'),
-    );
+    final response = await http.delete(Uri.parse('$baseUrl/$id'));
 
     if (response.statusCode != 200) {
       throw Exception('Failed to delete task');
