@@ -1,0 +1,18 @@
+# .NET build output
+TaskManager.API/bin/
+TaskManager.API/obj/
+
+# Local database files
+TaskManager.API/*.db
+TaskManager.API/*.db-shm
+TaskManager.API/*.db-wal
+
+# Local Android SDK configuration
+task_manager_app/android/local.properties
+
+# IDE and OS files
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
