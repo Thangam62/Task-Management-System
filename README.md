@@ -1,2 +1,2 @@
-# StaffManagementSystem
-Group project - Staff Management System
+# TaskManagementSystem
+ project - Task Management System
